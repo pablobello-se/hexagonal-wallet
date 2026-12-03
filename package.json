@@ -2,13 +2,23 @@
   "name": "hexagonal-wallet",
   "version": "0.0.0",
   "private": true,
-  "type":"module",
+  "type": "module",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/pablobello-se/hexagonal-wallet.git"
   },
-  "workspaces": ["packages/*", "apps/*", "tests/*"],
+  "workspaces": [
+    "packages/*",
+    "apps/*",
+    "tests/*"
+  ],
   "engines": {
     "node": "^26.0.0"
+  },
+  "scripts": {
+    "typecheck": "npm run typecheck --workspaces --if-present"
+  },
+  "devDependencies": {
+    "typescript": "~6.0.0"
   }
 }
