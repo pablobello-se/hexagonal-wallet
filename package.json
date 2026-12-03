@@ -9,6 +9,6 @@
   },
   "workspaces": ["packages/*", "apps/*", "tests/*"],
   "engines": {
-    "node": ">=26"
+    "node": "^26.0.0"
   }
 }
