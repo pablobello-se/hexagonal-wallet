@@ -1,24 +1,27 @@
 {
-  "name": "hexagonal-wallet",
-  "version": "0.0.0",
-  "private": true,
-  "type": "module",
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/pablobello-se/hexagonal-wallet.git"
-  },
-  "workspaces": [
-    "packages/*",
-    "apps/*",
-    "tests/*"
-  ],
-  "engines": {
-    "node": "^26.0.0"
-  },
-  "scripts": {
-    "typecheck": "npm run typecheck --workspaces --if-present"
-  },
-  "devDependencies": {
-    "typescript": "~6.0.0"
-  }
+    "name": "hexagonal-wallet",
+    "version": "0.0.0",
+    "private": true,
+    "type": "module",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/pablobello-se/hexagonal-wallet.git"
+    },
+    "workspaces": [
+        "packages/*",
+        "apps/*",
+        "tests/*"
+    ],
+    "engines": {
+        "node": "^26.0.0"
+    },
+    "scripts": {
+        "typecheck": "npm run typecheck --workspaces --if-present",
+        "format:write": "prettier --write .",
+        "format:check": "prettier --check ."
+    },
+    "devDependencies": {
+        "prettier": "3.10.2",
+        "typescript": "~6.0.0"
+    }
 }
