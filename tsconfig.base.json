@@ -1,0 +1,24 @@
+{
+    "compilerOptions": {
+        // Language and runtime
+        "target": "ES2024",
+        "lib": ["ES2024"],
+        "types": [],
+
+        // Modules (Node ESM)
+        "module": "NodeNext",
+        "moduleResolution": "NodeNext",
+        "verbatimModuleSyntax": true,
+        "isolatedModules": true,
+        "erasableSyntaxOnly": true,
+        "allowImportingTsExtensions": true,
+        "noEmit": true,
+
+        // Strictness
+        "strict": true,
+        "noUncheckedIndexedAccess": true,
+        "noFallthroughCasesInSwitch": true,
+
+        "skipLibCheck": true
+    }
+}

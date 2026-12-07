@@ -1,0 +1,44 @@
+{
+    "name": "hexagonal-wallet",
+    "version": "0.0.0",
+    "private": true,
+    "type": "module",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/pablobello-se/hexagonal-wallet.git"
+    },
+    "workspaces": [
+        "packages/*",
+        "apps/*",
+        "tests/*"
+    ],
+    "engines": {
+        "node": "^26.0.0"
+    },
+    "scripts": {
+        "db:up": "docker compose up -d --wait",
+        "db:down": "docker compose down",
+        "db:reset": "docker compose down -v && docker compose up -d --wait",
+        "db:psql": "docker compose exec postgres sh -c 'psql -U \"$POSTGRES_USER\" -d \"$POSTGRES_DB\"'",
+        "typecheck": "npm run typecheck --workspaces --if-present",
+        "format:write": "prettier --write .",
+        "format:check": "prettier --check .",
+        "lint": "eslint .",
+        "lint:fix": "eslint . --fix",
+        "prepare": "husky"
+    },
+    "devDependencies": {
+        "@commitlint/cli": "^21.3.0",
+        "@commitlint/config-conventional": "^21.3.0",
+        "@eslint/js": "^10.0.1",
+        "eslint": "^10.16.0",
+        "eslint-config-prettier": "^10.1.9",
+        "eslint-import-resolver-typescript": "^4.4.5",
+        "eslint-plugin-boundaries": "^7.4.5",
+        "husky": "^9.1.7",
+        "lint-staged": "^17.6.3",
+        "prettier": "3.10.2",
+        "typescript": "~6.0.0",
+        "typescript-eslint": "^8.74.0"
+    }
+}
