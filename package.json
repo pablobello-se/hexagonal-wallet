@@ -16,6 +16,10 @@
         "node": "^26.0.0"
     },
     "scripts": {
+        "db:up": "docker compose up -d --wait",
+        "db:down": "docker compose down",
+        "db:reset": "docker compose down -v && docker compose up -d --wait",
+        "db:psql": "docker compose exec postgres sh -c 'psql -U \"$POSTGRES_USER\" -d \"$POSTGRES_DB\"'",
         "typecheck": "npm run typecheck --workspaces --if-present",
         "format:write": "prettier --write .",
         "format:check": "prettier --check .",
