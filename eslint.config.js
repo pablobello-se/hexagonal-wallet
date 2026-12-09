@@ -31,6 +31,7 @@ export default defineConfig(
                 { type: 'domain', pattern: 'packages/domain' },
                 { type: 'application', pattern: 'packages/application' },
             ],
+            'boundaries/files': [{ pattern: '**/*.test.ts', category: 'test' }],
         },
         rules: {
             'boundaries/dependencies': [
@@ -39,6 +40,10 @@ export default defineConfig(
                     default: 'disallow',
                     checkAllOrigins: true,
                     policies: [
+                        {
+                            from: { file: { categories: 'test' } },
+                            allow: { to: { module: { origin: 'external', source: 'vitest' } } },
+                        },
                         {
                             from: { element: { type: 'domain' } },
                             allow: { to: { element: { type: 'domain' } } },
