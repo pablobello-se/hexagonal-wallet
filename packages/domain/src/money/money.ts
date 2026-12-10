@@ -40,7 +40,7 @@ export class Money {
         return Money.of(this.minor + other.minor, this.currency);
     }
 
-    substract(other: Money): Money {
+    subtract(other: Money): Money {
         this.assertSameCurrency(other);
         return Money.of(this.minor - other.minor, this.currency);
     }

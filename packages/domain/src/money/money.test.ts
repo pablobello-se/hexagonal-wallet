@@ -41,7 +41,7 @@ describe('Money', () => {
         });
 
         it('substracts, and can go negative', () => {
-            expect(ars(100).substract(ars(250)).minor).toBe(-150);
+            expect(ars(100).subtract(ars(250)).minor).toBe(-150);
         });
 
         it('negates, and the negation of zero is 0, not -0', () => {
@@ -55,7 +55,7 @@ describe('Money', () => {
 
         it('cannot mix currencies', () => {
             expect(() => ars(100).add(Money.of(100, 'USD'))).toThrow(CurrencyMismatchError);
-            expect(() => ars(100).substract(Money.of(100, 'USD'))).toThrow(CurrencyMismatchError);
+            expect(() => ars(100).subtract(Money.of(100, 'USD'))).toThrow(CurrencyMismatchError);
         });
     });
 

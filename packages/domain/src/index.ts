@@ -1,2 +1,11 @@
+export { Account, type AccountKind } from './ledger/account.ts';
+export {
+    InvalidJournalEntryError,
+    JournalEntry,
+    type InvalidEntryReason,
+} from './ledger/journal-entry.ts';
+export { Posting } from './ledger/posting.ts';
 export { CURRENCY_EXPONENTS, isCurrencyCode, type CurrencyCode } from './money/currency.ts';
 export { CurrencyMismatchError, Money } from './money/money.ts';
+export { assertNever } from './shared/assert-never.ts';
+export { err, ok, type Err, type Ok, type Result } from './shared/result.ts';
