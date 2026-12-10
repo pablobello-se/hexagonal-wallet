@@ -1,4 +1,6 @@
 export { Account, type AccountKind } from './ledger/account.ts';
+export { Balance, type InsufficientFunds } from './ledger/balance.ts';
+export { Hold } from './ledger/hold.ts';
 export {
     InvalidJournalEntryError,
     JournalEntry,
