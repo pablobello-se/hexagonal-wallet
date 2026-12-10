@@ -11,3 +11,13 @@ export { CURRENCY_EXPONENTS, isCurrencyCode, type CurrencyCode } from './money/c
 export { CurrencyMismatchError, Money } from './money/money.ts';
 export { assertNever } from './shared/assert-never.ts';
 export { err, ok, type Err, type Ok, type Result } from './shared/result.ts';
+export {
+    Transfer,
+    type CrossCurrency,
+    type SameAccount,
+    type Settlement,
+    type TransferFailureReason,
+    type TransferNotPending,
+    type TransferRejection,
+    type TransferStatus,
+} from './transfer/transfer.ts';
