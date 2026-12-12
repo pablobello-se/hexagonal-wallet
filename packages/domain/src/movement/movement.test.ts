@@ -26,7 +26,7 @@ const input = (overrides: Partial<MovementInput> = {}): MovementInput => ({
     category: 'salary',
     description: 'December',
     entryId: 'je-1',
-    occuredAt: at,
+    occurredAt: at,
     ...overrides,
 });
 

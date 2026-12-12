@@ -17,7 +17,7 @@ export type MovementInput = {
     readonly category: string;
     readonly description: string | null;
     readonly entryId: string;
-    readonly occuredAt: Date;
+    readonly occurredAt: Date;
 };
 
 type MovementProps = {
@@ -153,7 +153,7 @@ export class Movement {
     private static create(kind: MovementKind, input: MovementInput, metadata: Metadata): Recorded {
         const entry = JournalEntry.create(
             input.entryId,
-            input.occuredAt,
+            input.occurredAt,
             postingsFor(kind, input.account, input.external, input.amount),
         );
 
@@ -165,7 +165,7 @@ export class Movement {
             amount: input.amount,
             metadata,
             entryId: input.entryId,
-            occurredAt: input.occuredAt,
+            occurredAt: input.occurredAt,
             reversalEntryId: null,
             reversedAt: null,
         });
